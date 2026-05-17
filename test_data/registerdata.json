@@ -1,0 +1,19 @@
+{
+    "valid": {
+        "FirstName": "Aparna",
+        "LastName": "Dikshita",
+        "Address": "HREL",
+        "City": "Haldia",
+        "State": "West Bengal",
+        "ZipCode": "721657",
+        "Phone": "7908356581",
+        "SSN": "12345",
+        "Username": "john",
+        "Password": "demo",
+        "Confirm": "demo"
+    },
+    "invalidlogin": {
+        "User": "xyz",
+        "Pass": "789"
+    }
+}

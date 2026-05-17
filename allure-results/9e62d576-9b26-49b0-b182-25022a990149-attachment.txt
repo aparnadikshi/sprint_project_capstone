@@ -1,0 +1,13 @@
+Dropdown visible
+
+    Account Opened!
+    Congratulations, your account is now open.
+    Your new account number: 
+  
+
+    Account Opened!
+    Congratulations, your account is now open.
+    Your new account number: 
+  
+[ '13344', '13788' ]
+all account number are unique

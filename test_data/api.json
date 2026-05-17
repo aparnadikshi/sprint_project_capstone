@@ -1,0 +1,16 @@
+{
+    "getAccount": {
+        "accountId": 32214,
+        "expectedStatus": 200,
+        "expectedType": "CHECKING",
+        "expectedBalance": 100
+    },
+    "createAccount": {
+        "customerId": 12434,
+        "newAccountType": 0,
+        "fromAccountId": 13566,
+        "expectedStatus": 200,
+        "expectedType": "CHECKING"
+    },
+    "invalidAccountId": 99999999
+}

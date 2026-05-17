@@ -1,0 +1,1 @@
+{ id: 32214, customerId: 18872, type: 'CHECKING', balance: 100 }
